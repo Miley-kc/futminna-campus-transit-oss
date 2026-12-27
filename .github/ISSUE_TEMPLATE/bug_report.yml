@@ -1,0 +1,47 @@
+name: Bug Report
+description: Report a problem or error in OpenCampus
+title: "[BUG]: "
+labels: ["bug"]
+body:
+type: markdown
+attributes:
+value: "Thank you for reporting a bug. Please provide the details below."
+type: textarea
+id: description
+attributes:
+label: Describe the bug
+description: Explain what went wrong.
+validations:
+required: true
+type: textarea
+id: steps
+attributes:
+label: Steps to reproduce
+description: Explain how someone can reproduce the problem.
+placeholder: |
+1. Open the application
+2. Select an option
+3. Observe the error
+validations:
+required: true
+type: textarea
+id: expected
+attributes:
+label: Expected behaviour
+description: What should have happened?
+validations:
+required: true
+type: textarea
+id: actual
+attributes:
+label: Actual behaviour
+description: What happened instead?
+validations:
+required: true
+type: input
+id: environment
+attributes:
+label: Device or browser
+description: Mention the device or browser where the bug occurred.
+validations:
+required: false
