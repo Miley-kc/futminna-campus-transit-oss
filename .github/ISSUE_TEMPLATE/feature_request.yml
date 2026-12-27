@@ -1,0 +1,36 @@
+name: Feature Request
+description: Suggest a new feature or improvement for OpenCampus
+title: "[FEATURE]: "
+labels: ["enhancement"]
+body:
+type: markdown
+attributes:
+value: "Thank you for suggesting an improvement to OpenCampus."
+type: textarea
+id: problem
+attributes:
+label: Is your feature request related to a problem?
+description: Clearly describe the problem you want to solve.
+validations:
+required: true
+type: textarea
+id: solution
+attributes:
+label: Describe the solution
+description: Explain the feature you would like us to add.
+validations:
+required: true
+type: textarea
+id: alternatives
+attributes:
+label: Alternatives considered
+description: Describe any alternative solutions you have considered.
+validations:
+required: false
+type: textarea
+id: benefits
+attributes:
+label: Additional information
+description: Explain how this feature will benefit students, staff, or administrators.
+validations:
+required: false
